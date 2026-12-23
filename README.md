@@ -73,6 +73,7 @@ Skills that find the AI tells in something already built and fix them.
 | Skill | Description | Install |
 | --- | --- | --- |
 | [Web Design Guidelines](https://github.com/vercel-labs/agent-skills) | Vercel's skill for reviewing UI code against their web interface guidelines, alongside React and composition best-practice skills. | `npx skills add vercel-labs/agent-skills` |
+| [Composition Design Review](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/composition-design-review) | Reviews prepared video composition previews using the full frame index, inspects flagged frames for legibility and layout problems, and returns one prioritized repair list. | `npm install -g @orkas-ai/video-studio` then `ovs skills --install --target codex` |
 
 ## Collections
 
